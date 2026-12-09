@@ -99,7 +99,7 @@ main {
 }
 
 .page-header {
-    padding-bottom: 20px;
+    padding-bottom: 30px;
 }
 
 /* Container to center the content */
@@ -344,28 +344,46 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 
 /* TUNING / SERVICES page */
 
-.page-name,
+.services-container {
+    margin-bottom: 20px;
+}
+
+.services-heading {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    justify-content: space-between;
+    margin-bottom: 32px;
+}
+
+.page-services,
 .card-number {
     color: var(--rust);
     font-size: 11px;
     line-height: 16px;
     letter-spacing: 2px;
     text-transform: uppercase;
+    margin-top: 0;
 }
 
-.page-title {
+.services-title {
     color: var(--heading-black);
     font-size: 52px;
     line-height: 62px;
     letter-spacing: -1.6px;
     font-weight: 400;
+    margin: 0;
 }
 
-.services-about {
+.services-introduction {
+    align-self: end;
+    margin: 0;
     font-size: 16px;
     line-height: 26px;
     color: var(--text-dark);
 }
+
+/* SERVICES - CARDS */
 
 .services-cards-list {
     list-style: none;
@@ -376,8 +394,28 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 }
 
 .services-cards-item {
+    background-color: var(--card-light);
     border: 1px solid var(--card-border);
     padding: 20px;
+    border-radius: 12px;
+    position: relative;
+}
+
+.services-cards-item::after {
+    content: "";
+    position: absolute;
+    width: 14px;
+    height: 20px;
+    background: url(images/services-star-pic.png) no-repeat center;
+    background-size: contain;           /* Picture inside the given width+height*/
+    top: 20px;
+    right: 20px;
+}
+
+
+.services-cards-item:hover,
+.services-cards-item:focus {
+    background-color: var(--body-bg);
 }
 
 .services-card-heading {
@@ -397,13 +435,46 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 
 
 
-/* Footer */
+/* FOOTER */
 
 .footer-wrapper {
     padding: 15px 20px;
     border-top: 1px solid var(--card-border);
 }
 
+/* FOOTER HOMEPAGE */
+
 .footer-copyright {
     margin: 0;
+}
+
+/* FOOTER SERVICES */
+
+.footer-services {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;   /* Equal borders, width for the middle element according to its content */
+    align-items: center;            /* All elements centered vertically */
+}
+
+.footer-logo img {
+    display: block;                 /* Removes empty space under the logo */
+}
+
+.footer-back {
+    font-size: 13px;
+    line-height: 20px;
+    color: var(--rust);
+    font-weight: 500;
+    justify-self: end;
+}
+
+.footer-back::after {
+    content: "";
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    padding-left: 6px;
+    vertical-align: middle;
+    background: url(images/arrow-forward.png) no-repeat center;
+    transform: rotate(-90deg);
 }
