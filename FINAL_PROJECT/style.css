@@ -204,11 +204,11 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
     mask: url("images/arrow-up-diag.png") no-repeat center;
 }
 
-/* Main */
+/* MAIN */
 
 /* Hero block */
 
-.main-wrapper {
+.homepage-main-container {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
@@ -300,25 +300,6 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
     display: flex;
     align-items: center;
     gap: 24px;
-}
-
-.button-rust {
-    background-color: var(--rust);
-    border: 1px solid var(--rust);
-    color: var(--white);
-    display: inline-flex;           /* */
-    align-items: center;            /* vertical alignment */
-    justify-content: center;        /* horisontal alignment */
-    box-sizing: border-box;
-    width: 146px;
-    height: 52px;
-    padding: 0;                     /* centers the flex, no need for paddings */
-}
-
-.button-rust:hover,
-.button-rust:focus {
-    background-color: var(--body-bg);
-    color: var(--rust);
 }
 
 .cta-services {
