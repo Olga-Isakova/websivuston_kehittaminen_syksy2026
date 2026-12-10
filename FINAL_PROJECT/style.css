@@ -161,6 +161,7 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
     display: block;
     font-size: 14px;
     line-height: 22px;
+    color: var(--text-dark)
 }
 
 .site-navigation a:hover,
@@ -348,7 +349,9 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
     margin-bottom: 20px;
 }
 
-.services-heading {
+.services-heading,
+.booking-heading,
+.partners-heading {
     display: grid;
     grid-template-columns: 2fr 1fr;
     gap: 20px;
@@ -357,6 +360,7 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 }
 
 .page-services,
+.page-contact,
 .card-number {
     color: var(--rust);
     font-size: 11px;
@@ -385,7 +389,9 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 
 /* SERVICES - CARDS */
 
-.services-cards-list {
+.services-cards-list,
+.partner-list,
+.business-info-list {
     list-style: none;
     display: flex;
     gap: 20px;
@@ -393,7 +399,8 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
     padding: 0;
 }
 
-.services-cards-item {
+.services-cards-item,
+.partner-card-item {
     background-color: var(--card-light);
     border: 1px solid var(--card-border);
     padding: 20px;
@@ -401,7 +408,8 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
     position: relative;
 }
 
-.services-cards-item::after {
+.services-cards-item::after,
+.partner-card-item::after {
     content: "";
     position: absolute;
     width: 14px;
@@ -414,7 +422,9 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 
 
 .services-cards-item:hover,
-.services-cards-item:focus {
+.services-cards-item:focus,
+.partner-card-item:hover,
+.partner-card-item:focus {
     background-color: var(--body-bg);
 }
 
@@ -433,7 +443,31 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 }
  
 
+/* CONTACT page */
 
+.booking-form,
+.booking-direct,
+.booking-travel-fees {
+    background-color: var(--card-light);
+    border: 1px solid var(--card-border);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.business-info {
+    border-top: 1px solid var(--card-border);
+    margin-top: 20px;
+}
+
+.form-columns {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr;
+}
+
+input {
+    width: 100%;
+}
 
 /* FOOTER */
 

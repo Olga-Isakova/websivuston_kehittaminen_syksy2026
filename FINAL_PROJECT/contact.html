@@ -16,6 +16,9 @@
             <nav class="header-navigation">
                 <ul class="site-navigation">
                     <li>
+                        <a href="index.html">Home</a>
+                    </li>
+                    <li>
                         <a href="pricing.html">Pricing</a>
                     </li>
                     <li>
@@ -34,15 +37,131 @@
 
     <main>
         <div class="main-wrapper container">
+            <div class="contact-container">
+                <section class="booking">
+                    <div class="booking-heading">
+                        <div>
+                            <p class="page-contact">04 / Contact</p>
+                            <h1 class="contact-title">Book a visit</h1>
+                        </div>
+                        <p class="contact-introduction">Tell me about your piano and where it is. I will reply with a suitable time.</p>
+                    </div>
 
 
-            
+                    <div class="booking-form">
+                        <form class="">
+                            <div class="form-columns">
+                                <div>
+                                    <label for="fname">Name</label><br>
+                                    <input type="text" id="fname" name="fname" placeholder="Your name"><br>
+                                    <label for="email">Email</label><br>
+                                    <input type="text" id="email" name="email" placeholder="name@example.com"><br>
+                                    <label for="ptype">Piano type</label><br>
+                                    <select type="text" id="ptype" name="ptype">
+                                        <option value="ptype-1">Piano type 1</option>
+                                        <option value="ptype-2">Piano type 2</option>
+                                        <option value="ptype-3">Piano type 3</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="phone">Phone</label><br>
+                                    <input type="text" id="phone" name="phone" placeholder="+358"><br>
+                                    <label for="town">Town</label><br>
+                                    <input type="text" id="town" name="town" placeholder="e.g. Espoo"><br>
+                                    <label for="service-type">Service</label><br>
+                                    <select type="text" id="stype" name="stype">
+                                        <option value="stype-1">Service type 1</option>
+                                        <option value="stype-2">Service type 2</option>
+                                        <option value="stype-3">Service type 3</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div>
+                                <label for="phone">Message</label><br>
+                                <input type="text" id="phone" name="phone" placeholder="When was the piano last tuned? Anything that sounds or feels wrong?"><br>
+                                <p>I agree that my details are used only to reply to this request.</p>
+                                <a class="request button-rust">Send request</a>
+                            </div>
+                            
+                        </form>
+                        
+                    </div>
+
+
+                    <div class="booking-direct">
+
+                    </div>
+
+
+                    <div class="booking-travel-fees">
+
+                    </div>
+                </section>
+                
+
+
+                <section class="partners">
+                    <div class="partners-heading">
+                        <h2 class="partners-title">Partner services</h1>
+                        <p class="services-introduction">For work outside tuning and care.</p>
+                    </div>
+                    <div class="partner-cards">
+                        <ul class="partner-list">
+                            <li class="partner-card-item">
+                                <p class="card-number">01</p>
+                                <h2 class="partners-card-heading">Partner name</h2>
+                                <p class="partners-card-text">Description of the partner's business.</p>
+                            </li>
+                            <li class="partner-card-item">
+                                <p class="card-number">02</p>
+                                <h2 class="partners-card-heading">Partner name</h2>
+                                <p class="partners-card-text">Description of the partner's business.</p>
+                            </li>
+                            <li class="partner-card-item">
+                                <p class="card-number">03</p>
+                                <h2 class="partners-card-heading">Partner name</h2>
+                                <p class="partners-card-text">Description of the partner's business.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+
+
+                <section class="business-info">
+                    <ul class="business-info-list">
+                        <li class="business-info-item">
+                            <h3 class="business-heading">Business</h3>
+                            <p class="business-text">Business name</p>
+                        </li>
+                        <li class="business-info-item">
+                            <h3 class="business-heading">Business ID</h3>
+                            <p class="business-text">Y-tunnus: ___________</p>
+                        </li>
+                        <li class="business-info-item">
+                            <h3 class="business-heading">VAT</h3>
+                            <p class="business-text">Exempt from VAT under section 3 of the Value Added Tax Act (arvonlisäverolaki).</p>
+                        </li>
+                        <li class="business-info-item">
+                            <h3 class="business-heading">Privacy</h3>
+                            <p class="business-text">Short privacy note: what data the form collects and how long it is kept.</p>
+                        </li>
+                    </ul>
+                </section>
+            </div>
         </div>
     </main>
     
     <footer class="page-footer">
         <div class="footer-wrapper container">
-            <p class="footer-copyright">In-home tuning & piano care</p>
+            <div class="footer-services">
+                <a class="footer-logo" href="index.html">
+                    <img src="images/footer-wordmark-logo.png" alt="Stillnote piano care logo">
+                </a>
+                <p class="footer-copyright">In-home tuning & piano care</p>
+                <a class="footer-back" href="#">Back to top</a>
+            </div>
+            
         </div>
     </footer>
 </body>
