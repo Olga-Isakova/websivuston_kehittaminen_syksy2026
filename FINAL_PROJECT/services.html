@@ -41,7 +41,7 @@
                 <div class="services-heading">
                     <div>
                         <p class="page-services">01 / Services</p>
-                        <h1 class="services-title">Care for the key.</h1>
+                        <h1 class="services-title">Care for the key</h1>
                     </div>
                     <p class="services-introduction">From a routine tune-up to a piano that hasn’t been played in years.</p>
                 </div>
@@ -55,7 +55,7 @@
                         </li>
                         <li class="services-cards-item">
                             <p class="card-number">02</p>
-                            <h2 class="services-card-heading">Piano adjustment</h2>
+                            <h2 class="services-card-heading">Pitch adjustment</h2>
                             <p class="services-card-text">If the piano has drifted well below pitch, it may need a pitch raise before a fine tuning.</p>
                         </li>
                         <li class="services-cards-item">
@@ -67,40 +67,61 @@
 
                 </div>
 
-                <section class="gallery">
-                    <ul class="gallery-photos">
-                        <li class="gallery-slide slide-current"><img src="images/piano_tuning_sample_8.jpeg" alt="Piano tuning. Sample picture"></li>
-                        <li class="gallery-slide"><img src="images/piano_tuning_sample_1.jpg" alt="Piano tuning. Sample picture"></li>
-                        <li class="gallery-slide"><img src="images/piano_tuning_sample_3.jpg" alt="Piano tuning. Sample picture"></li>
+                <section class="slideshow">
+                    <ul class="slideshow-photos">
+                        <li class="slideshow-slide slide-current"><img src="images/piano_tuning_sample_8.jpeg" alt="Piano tuning. Sample picture"></li>
+                        <li class="slideshow-slide"><img src="images/piano_tuning_sample_1.jpg" alt="Piano tuning. Sample picture"></li>
+                        <li class="slideshow-slide"><img src="images/piano_tuning_sample_3.jpg" alt="Piano tuning. Sample picture"></li>
                     </ul>
-                    <div class="gallery-panel">
-                        <ul class="gallery-captions">
-                            <li class="gallery-caption slide-current">
+                    <div class="slideshow-panel">
+                        <ul class="slideshow-captions">
+                            <li class="slideshow-caption slide-current">
                                 <p class="fig-number">01 / 03</p>
-                                <h3>At work</h3>
-                                <p>Every visit starts with listening to the piano.</p>
+                                <h3 class="fig-caption-heading">At work</h3>
+                                <p class="fig-caption-text">Every visit starts with listening to the piano.</p>
                             </li>
-                            <li class="gallery-caption slide-current">
+                            <li class="slideshow-caption">
                                 <p class="fig-number">02 / 03</p>
-                                <h3>Where the pitch is set</h3>
-                                <p>Each pin is turned until the string sits exactly in tune.</p>
+                                <h3 class="fig-caption-heading">Where the pitch is set</h3>
+                                <p class="fig-caption-text">Each pin is turned until the string sits exactly in tune.</p>
                             </li>
-                            <li class="gallery-caption slide-current">
+                            <li class="slideshow-caption">
                                 <p class="fig-number">03 / 03</p>
-                                <h3>Inside the action</h3>
-                                <p>Hammers and dampers decide how the kesy feel.</p>
+                                <h3 class="fig-caption-heading">Inside the action</h3>
+                                <p class="fig-caption-text">Hammers and dampers decide how the keys feel.</p>
                             </li>
                         </ul>
 
-                        <div class="gallery-controls">
-                            <div class="gallery-progress">
+                        <div class="slideshow-controls">
+                            <div class="slideshow-progress">
                                 <span class="slide-current"></span><span></span><span></span>
                             </div>
-                            <button class="gallery-arrow arrow-back allery-prev" typs="button" aria-label="Previous photo"></button>
-                            <button class="gallery-arrow arrow-forward gallery-next" typs="button" aria-label="Next photo"></button>
+                            <button class="slider-arrow arrow-back slideshow-prev" type="button" aria-label="Previous photo"></button>
+                            <button class="slider-arrow arrow-forward slideshow-next" type="button" aria-label="Next photo"></button>
                         </div>
                     </div>
-                </div>
+                </section>
+
+                <section class="gallery">
+                    <div class="gallery-heading">
+                        <div>
+                            <p class="page-gallery">02 / Gallery</p>
+                            <h2 class="gallery-title">Behind the cover</h2>
+                        </div>
+                        <p class="gallery-introduction">A look inside the instrument and at the work during a visit.</p>
+                    </div>
+
+                    <ul class="photo-grid">
+                        <li class="photo-item"><img src="images/piano_tuning_sample_1.jpg" alt="Tuning image_sample"></li>
+                        <li class="photo-item"><img src="images/piano_tuning_sample_2.jpg" alt="Tuning image_sample"></li>
+                        <li class="photo-item"><img src="images/piano_tuning_sample_3.jpg" alt="Tuning image_sample"></li>
+                        <li class="photo-item"><img src="images/piano_tuning_sample_4.jpg" alt=Tuning image_sample"></li>
+                        <li class="photo-item"><img src="images/piano_tuning_sample_5.jpg" alt="Tuning image_sample"></li>
+                        <li class="photo-item"><img src="images/piano_tuning_sample_6.jpg" alt="Tuning image_sample"></li>
+                        <li class="photo-item"><img src="images/piano_tuning_sample_7.jpg" alt="Tuning image_sample"></li>
+                        <li class="photo-item"><img src="images/piano_tuning_sample_8.jpeg" alt="Tuning image_sample"></li>
+                    </ul>
+                </section>
             </div>
         
         </div>
@@ -118,5 +139,7 @@
             
         </div>
     </footer>
+
+<script src="slideshow.js"></script>
 </body>
 </html>
