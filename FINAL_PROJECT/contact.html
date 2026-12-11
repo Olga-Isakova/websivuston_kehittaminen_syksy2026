@@ -52,24 +52,24 @@
                         <form class="booking-form" action="">
                             <div class="form-columns">
                                 <div>
-                                    <label for="fname">Name</label><br>
-                                    <input type="text" id="fname" name="fname" placeholder="Your name"><br>
-                                    <label for="email">Email</label><br>
-                                    <input type="text" id="email" name="email" placeholder="name@example.com"><br>
-                                    <label for="ptype">Piano type</label><br>
-                                    <select type="text" id="ptype" name="ptype">
+                                    <label for="fname">Name</label>
+                                    <input type="text" id="fname" name="fname" placeholder="Your name">
+                                    <label for="email">Email</label>
+                                    <input type="text" id="email" name="email" placeholder="name@example.com">
+                                    <label for="ptype">Piano type</label>
+                                    <select id="ptype" name="ptype">
                                         <option value="ptype-1">Upright piano</option>
                                         <option value="ptype-2">Piano type 2</option>
                                         <option value="ptype-3">Piano type 3</option>
                                     </select>
                                 </div>
                                 <div>
-                                    <label for="phone">Phone</label><br>
-                                    <input type="text" id="phone" name="phone" placeholder="+358"><br>
-                                    <label for="town">Town</label><br>
-                                    <input type="text" id="town" name="town" placeholder="e.g. Espoo"><br>
-                                    <label for="service-type">Service</label><br>
-                                    <select type="text" id="stype" name="stype">
+                                    <label for="phone">Phone</label>
+                                    <input type="text" id="phone" name="phone" placeholder="+358">
+                                    <label for="town">Town</label>
+                                    <input type="text" id="town" name="town" placeholder="e.g. Espoo">
+                                    <label for="stype">Service</label>
+                                    <select id="stype" name="stype">
                                         <option value="stype-1">Regular tuning</option>
                                         <option value="stype-2">Urgent repair</option>
                                         <option value="stype-3">Service type 3</option>
@@ -77,13 +77,13 @@
                                 </div>
                             </div>
                             <div>
-                                <label for="message">Message</label><br>
-                                <textarea type="text" id="message" name="message" rows="4" cols="50" placeholder="When was the piano last tuned? Anything that sounds or feels wrong?"></textarea>
-                                <br>
-                                <label for="data-use">I agree that my details are used only to reply to this request.</label>
-                                <input type="checkbox" id="data-use" name="data-use">
-                                <br>
-                                <input type="submit" value="Send request" class="button button-rust">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="4" cols="50" placeholder="When was the piano last tuned? Anything that sounds or feels wrong?"></textarea>
+                                <label class="form-check">
+                                    <input type="checkbox" name="data-use">
+                                    I agree that my details are used only to reply to this request.
+                                </label>
+                                <button type="submit" value="Send request" class="button button-rust">Send request</button>
                             </div>
                             
                         </form>
@@ -138,7 +138,7 @@
                 <section class="partners">
                     <div class="partners-heading">
                         <h2 class="partners-title">Partner services</h1>
-                        <p class="services-introduction">For work outside tuning and care.</p>
+                        <p class="partner-services-introduction">For work outside tuning and care.</p>
                     </div>
                     <div class="partner-cards">
                         <ul class="partner-list">
@@ -175,7 +175,7 @@
                         </li>
                         <li class="business-info-item">
                             <h3 class="business-heading">VAT</h3>
-                            <p class="business-text">Exempt from VAT under section 3 of the Value Added Tax Act (arvonlisäverolaki).</p>
+                            <p class="business-text VAT-text">Exempt from VAT under section 3 of the Value Added Tax Act (arvonlisäverolaki).</p>
                         </li>
                         <li class="business-info-item">
                             <h3 class="business-heading">Privacy</h3>
