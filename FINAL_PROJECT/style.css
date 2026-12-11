@@ -101,7 +101,7 @@ main {
 }
 
 .page-header {
-    padding-bottom: 30px;
+    padding-bottom: 20px;
 }
 
 /* Container to center the content */
@@ -171,6 +171,10 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
   text-decoration: underline;
   text-underline-offset: 0.2em;
   color: var(--rust);
+}
+
+.nav-hidden {
+    visibility: hidden;
 }
 
 /* Booking */
@@ -353,7 +357,8 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 
 .services-heading,
 .booking-heading,
-.partners-heading {
+.partners-heading,
+.prices-heading {
     display: grid;
     grid-template-columns: 2fr 1fr;
     gap: 20px;
@@ -363,18 +368,20 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 
 .page-services,
 .page-contact,
-.card-number {
+.card-number,
+.page-pricing {
     color: var(--rust);
     font-size: 11px;
     line-height: 16px;
     letter-spacing: 2px;
     text-transform: uppercase;
-    margin-top: 0;
+    margin: 0;
 }
 
 .services-title,
 .contact-title,
-.partners-title {
+.partners-title,
+.prices-title {
     color: var(--heading-black);
     font-size: 52px;
     line-height: 62px;
@@ -385,7 +392,8 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 
 .services-introduction,
 .contact-introduction,
-.partner-services-introduction {
+.partner-services-introduction,
+.prices-introduction {
     align-self: end;
     margin: 0;
     font-size: 16px;
@@ -452,6 +460,75 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
     line-height: 24px;
 }
  
+/* SERVICES: Gallery */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.gallery-photos {
+    grid-column: 1/3;
+    list-style: none;
+    height: 230px;
+    margin: 0;
+    padding: 0;
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    overflow: hidden;               /* Cuts photo corners by the radius */
+}
+
+.gallery-slide {
+    grid-area: 1/1;
+    opacity: 0;
+    transition: opacity 0.8s;        /* Smooth crossfade */
+}
+
+.gallery-slide .slide-current {
+    opacity: 1;
+}
+
+.gallery-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;                       /* Overrides global height: auto */
+    object-fit: cover;                  /* Fills the frame without stretching */
+}
+
+/* Caption panel: 3rd column, looks like a card */
+
+.gallery-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;      /* Text on top, controls at the bottom */
+    padding: 20px;
+    background-color: var(--card-light);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+}
+
+.gallery-captions {
+    list-style: none;
+    display: grid;
+    margin: 0;
+    padding: 0;
+}
+
+.gallery-caption {
+    grid-area: 1/1;
+    visibility: hidden;
+}
+
+.gallery-caption .slide-current {
+    visibility: visible;
+}
+
+/* Controls */
+
+
+
 
 /* CONTACT page */
 
@@ -460,15 +537,18 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 
 .booking-form-container,
 .booking-direct,
-.booking-travel-fees {
+.booking-travel-fees,
+.pricing-travel-fees,
+.pricing-vat {
     background-color: var(--card-light);
     border: 1px solid var(--card-border);
-    padding: 20px;
+    padding: 15px;
     border-radius: 12px;
 }
 
 .direct-heading,
-.travel-heading {
+.travel-heading,
+.vat-heading {
     color: var(--rust);
     text-transform: uppercase;
     font-size: 13px;
@@ -477,34 +557,39 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
     font-weight: normal;
     margin: 0;
     padding: 0;
-    margin-bottom: 20px;
+    margin-bottom: 8px;
 }
 
 /* Grid-container with 4 elements */
 
-.booking {
+.booking,
+.prices-container {
     display: grid;
     grid-template-columns: 2fr 1fr;
-    gap: 20px;
-    margin-bottom: 28px;
+    gap: 10px 20px;
+    margin-bottom: 10px;
 }
 
-.booking-heading {
+.booking-heading,
+.prices-heading {
     grid-column: 1/3;
     grid-row: 1/2;
     margin: 0;
 }
 
-.booking-form-container {
+.booking-form-container,
+.prices-table {
     grid-column: 1/2;
     grid-row: 2/4;
 }
 
-.booking-direct {
+.booking-direct,
+.pricing-travel-fees {
     grid-column: 2/-1;
 }
 
-.booking-travel-fees {
+.booking-travel-fees,
+.prices-vat {
     grid-column: 2/-1;
 }
 
@@ -632,8 +717,8 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
     grid-template-columns: 1fr 1fr;
     gap: 8px;
     border-bottom: 1px solid var(--card-border);
-    padding-bottom: 8px;
-    padding-top: 8px;
+    padding-bottom: 6px;
+    padding-top: 6px;
 }
 
 .travel-fees-item:first-child {
@@ -656,8 +741,8 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
     margin: 0;
     justify-self: end;
     color: var(--text-dark);
-    font-size: 18px;
-    line-height: 24px;
+    font-size: 14px;
+    line-height: 20px;
 }
 
 .travel-area {
@@ -724,8 +809,7 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
     font-style: italic;
     margin: 0;
 }
-
-.VAT-text {
+.vat-text {
     color: var(--text-dark);
     font-style: normal;
 }
@@ -735,6 +819,74 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 .footer-wrapper {
     padding: 15px 20px;
     border-top: 1px solid var(--card-border);
+}
+
+/* PAGE PRICES */
+
+.prices-table {
+    align-self: start;
+    width: 100%;
+    border-collapse: collapse;
+    border-top: 1px solid var(--card-border);
+}
+
+.prices-table td {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--card-border);
+    vertical-align: baseline;             /* Number, name and price on the same line. Usually: middle */
+}
+
+.col-number {
+    color: var(--rust);
+    font-size: 13px;
+    line-height: 19px;
+    margin: 0;
+    padding: 0;
+    width: 30px;
+}
+
+.col-service-heading {
+    margin: 0;
+    padding: 0;
+    margin-bottom: 6px;
+    font-size: 18px;
+    line-height: 24px;
+}
+
+.col-service-text {
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.col-price {
+    text-align: right;
+}
+
+/* VISIT PRICE */
+
+
+
+/* Pricing page: VAT block */
+
+.vat-heading {
+    margin: 0;
+    padding: 0;
+    margin-bottom: 6px;
+}
+
+.vat-info {
+    margin: 0;
+    padding: 0;
+    margin-bottom: 6px;
+    font-size: 13px;
+    line-height: 20px;
+}
+
+.pricing-vat .vat-text {
+    margin: 0;
+    padding: 0;
 }
 
 /* FOOTER HOMEPAGE */
