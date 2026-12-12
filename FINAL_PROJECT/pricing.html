@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Piano Tuning</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body class="page-body">
@@ -37,15 +38,16 @@
 
     <main>
         <div class="main-wrapper container">
-            <section class="prices-container">
-                <div class="prices-heading">
+            <div class="section-heading">
                     <div>
-                        <p class="page-pricing">02 / Pricing</p>
-                        <h1 class="prices-title">Prices</h1>
+                        <p class="section-label">02 / Pricing</p>
+                        <h1 class="section-title">Prices</h1>
                     </div>
-                    <p class="prices-introduction">Common services and prices.</p>
+                    <p class="section-introduction">Common services and prices.</p>
                     
-                </div>
+            </div>
+            
+            <div class="two-columns">
 
                 <table class="prices-table">
                     <tr>
@@ -89,39 +91,40 @@
                     </tr>
                 </table>
 
-                <div class="pricing-travel-fees">
-                    <h2 class="travel-heading">Visit price</h3>
-                        <ul class="travel-fees-list">
-                            <li class="travel-fees-item">
-                                <h3 class="travel-zone">Zone A</h3>
-                                <p class="travel-price">Included</p>
-                                <p class="travel-area">Helsinki, Espoo, Vantaa, Kauniainen</p>
-                            </li>
-                            <li class="travel-fees-item">
-                                <h3 class="travel-zone">Zone B</h3>
-                                <p class="travel-price">20 euro</p>
-                                <p class="travel-area">Kirkkonummi, Sipoo, Kerava, Tuusula, Järvenpää, Nurmijärvi, Siuntio</p>
-                            </li>
-                            <li class="travel-fees-item">
-                                <h3 class="travel-zone">Zone C</h3>
-                                <p class="travel-price">30-40 euro</p>
-                                <p class="travel-area">Porvoo, Lohja, Hyvinkää</p>
-                            </li>
-                            <li class="travel-fees-item">
-                                <h3 class="travel-zone">Zone D</h3>
-                                <p class="travel-price">By distance</p>
-                                <p class="travel-area">Loviisa, Tammisaari, Hanko</p>
-                            </li>
-                        </ul>
-                </div>
+                <div class="side-column">
+                    <div class="panel">
+                        <h2 class="travel-heading">Visit price</h2>
+                            <ul class="travel-fees-list">
+                                <li class="travel-fees-item">
+                                    <h3 class="travel-zone">Zone A</h3>
+                                    <p class="travel-price">Included</p>
+                                    <p class="travel-area">Helsinki, Espoo, Vantaa, Kauniainen</p>
+                                </li>
+                                <li class="travel-fees-item">
+                                    <h3 class="travel-zone">Zone B</h3>
+                                    <p class="travel-price">20 euro</p>
+                                    <p class="travel-area">Kirkkonummi, Sipoo, Kerava, Tuusula, Järvenpää, Nurmijärvi, Siuntio</p>
+                                </li>
+                                <li class="travel-fees-item">
+                                    <h3 class="travel-zone">Zone C</h3>
+                                    <p class="travel-price">30-40 euro</p>
+                                    <p class="travel-area">Porvoo, Lohja, Hyvinkää</p>
+                                </li>
+                                <li class="travel-fees-item">
+                                    <h3 class="travel-zone">Zone D</h3>
+                                    <p class="travel-price">By distance</p>
+                                    <p class="travel-area">Loviisa, Tammisaari, Hanko</p>
+                                </li>
+                            </ul>
+                    </div>
 
-                <div class="pricing-vat">
-                    <!-- <h2 class="vat-heading">VAT</h2> -->
-                    <!-- <h3 class="vat-info"></h3> -->
-                    <p class="vat-text">Prices are final. VAT is not charged. The business is exempt from VAT under section 3 of the Value Added Tax Act (arvonlisäverolaki).</p>
+                    <div class="panel">
+                        <p class="vat-text">Prices are final. VAT is not charged. The business is exempt from VAT under section 3 of the Value Added Tax Act (arvonlisäverolaki).</p>
+                    </div>
                 </div>
+                
 
-            </section>
+            </div>
 
 
         </div>

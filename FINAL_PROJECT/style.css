@@ -1,8 +1,6 @@
 :root {
-    --black: #000000;
     --body-bg: #faf5ed;
     --rust: #904B38;
-    --card-dark: #DCCBC0;
     --card-border: #DCCBC0;
     --card-light: #F4E8DC;
     --heading-black: #302621;
@@ -24,10 +22,6 @@ p {
     line-height: 20px;
     font-weight:400;
     color: var(--text-dark);
-}
-
-.visually-hidden {
-    display: none;
 }
 
 /* BUTTON styles*/
@@ -88,8 +82,9 @@ p {
     padding: 0;
     min-width: 320px;
     min-height: 100vh;
-    display: flex;              /* To create sticky footer */
+    display: flex;                      /* To create sticky footer */
     flex-direction: column;
+    font-family: "Inter", sans-serif;
     font-size: 18px;
     line-height: 24px;
     color: var(--text-dark);
@@ -97,11 +92,20 @@ p {
 }
 
 main {
-    flex: 1; /* To create sticky footer */
+    flex: 1;                            /* To create sticky footer */
+    padding-bottom: 40px;
+}
+
+h1, h2, h3 {
+    font-family: "Playfair Display", serif;
 }
 
 .page-header {
     padding-bottom: 20px;
+}
+
+input, select, textarea, button {
+    font-family: inherit;           /* Form fields don't inherit the font by default */
 }
 
 /* Container to center the content */
@@ -115,10 +119,6 @@ main {
 }
 
 /* Bar: Logo + navigation */
-
-.header-bar {
-    margin-bottom: 10px;
-}
 
 .header-wrapper {
     display: flex;
@@ -159,11 +159,10 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 }
 
 .site-navigation a {
-    color: var(--black);
     display: block;
     font-size: 14px;
     line-height: 22px;
-    color: var(--text-dark)
+    color: var(--text-dark);
 }
 
 .site-navigation a:hover,
@@ -175,40 +174,6 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 
 .nav-hidden {
     visibility: hidden;
-}
-
-/* Booking */
-
-.header-booking-button {
-    border: 1px solid var(--rust);
-    background-color: var(--body-bg);
-    color: var(--rust);
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    box-sizing: border-box;
-    border-radius: 99px;
-    font-size: 13px;
-    line-height: 20px;
-    width: 138px;
-    height: 44px;
-}
-
-.header-booking-button:hover,
-.header-booking-button:focus {
-    background-color: var(--rust);
-    color: var(--white);
-}
-
-.header-booking-button::after {
-    content: "";
-    display: block;
-    width: 16px;
-    height: 20px;
-    margin-left: 8px;
-    background-color: currentColor;   /* color = button text color */
-    -webkit-mask: url("images/arrow-up-diag.png") no-repeat center;
-    mask: url("images/arrow-up-diag.png") no-repeat center;
 }
 
 /* MAIN */
@@ -337,6 +302,10 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
     margin-bottom: 12px;
 }
 
+.hero-photo-wrapper {
+    margin: 0;
+}
+
 .hero-photo-wrapper figcaption {
     text-transform: uppercase;
     font-size: 10px;
@@ -366,15 +335,7 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 
 /* TUNING / SERVICES page */
 
-.services-container {
-    margin-bottom: 20px;
-}
-
-.services-heading,
-.booking-heading,
-.partners-heading,
-.prices-heading,
-.gallery-heading {
+.section-heading {
     display: grid;
     grid-template-columns: 2fr 1fr;
     gap: 20px;
@@ -382,11 +343,8 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
     margin-bottom: 20px;
 }
 
-.page-services,
-.page-contact,
-.card-number,
-.page-pricing,
-.page-gallery {
+.section-label,
+.card-number {
     color: var(--rust);
     font-size: 11px;
     line-height: 16px;
@@ -395,11 +353,7 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
     margin: 0;
 }
 
-.services-title,
-.contact-title,
-.partners-title,
-.prices-title,
-.gallery-title {
+.section-title {
     color: var(--heading-black);
     font-size: 52px;
     line-height: 62px;
@@ -408,11 +362,7 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
     margin: 0;
 }
 
-.services-introduction,
-.contact-introduction,
-.partner-services-introduction,
-.prices-introduction,
-.gallery-introduction {
+.section-introduction {
     align-self: end;
     margin: 0;
     font-size: 16px;
@@ -422,8 +372,7 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 
 /* SERVICES - CARDS */
 
-.services-cards-list,
-.partner-list,
+.cards-list,
 .business-info-list {
     list-style: none;
     display: flex;
@@ -432,22 +381,16 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
     padding: 0;
 }
 
-.services-cards-item,
-.partner-card-item {
+.cards-item {
     background-color: var(--card-light);
     border: 1px solid var(--card-border);
     padding: 20px;
     border-radius: 12px;
     position: relative;
+    flex: 1;
 }
 
-.booking-direct {
-    position: relative;
-}
-
-
-.services-cards-item::after,
-.partner-card-item::after {
+.cards-item::after {
     content: "";
     position: absolute;
     width: 14px;
@@ -458,15 +401,9 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
     right: 20px;
 }
 
-.services-cards-item:hover,
-.services-cards-item:focus,
-.partner-card-item:hover,
-.partner-card-item:focus {
+.cards-item:hover,
+.cards-item:focus {
     background-color: var(--body-bg);
-}
-
-.services-cards-item {
-    flex: 1;
 }
 
 .services-card-heading {
@@ -486,14 +423,10 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 /* SERVICES: Slideshow */
 
 .slideshow {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
     margin-top: 20px;
 }
 
 .slideshow-photos {
-    grid-column: 1/3;
     display: grid;
     list-style: none;
     height: 330px;
@@ -638,18 +571,6 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
     opacity: 0.6; 
 }
 
-@media (max-width: 900px) {
-    .photo-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 500px) {
-    .photo-grid {
-        grid-template-columns: 1fr;
-    }
-}
-
 /* SERVICES: Gallery ---> button around each photo */
 
 .photo-open {
@@ -714,11 +635,7 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 
 /* Cards: BOOKING, DIRECT, TRAVEL AREAS AND FEES */
 
-.booking-form-container,
-.booking-direct,
-.booking-travel-fees,
-.pricing-travel-fees,
-.pricing-vat {
+.panel {
     background-color: var(--card-light);
     border: 1px solid var(--card-border);
     padding: 15px;
@@ -726,8 +643,7 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 }
 
 .direct-heading,
-.travel-heading,
-.vat-heading {
+.travel-heading {
     color: var(--rust);
     text-transform: uppercase;
     font-size: 13px;
@@ -741,36 +657,17 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 
 /* Grid-container with 4 elements */
 
-.booking,
-.prices-container {
+.two-columns {
     display: grid;
     grid-template-columns: 2fr 1fr;
-    gap: 10px 20px;
-    margin-bottom: 10px;
+    gap: 20px;
 }
 
-.booking-heading,
-.prices-heading {
-    grid-column: 1/3;
-    grid-row: 1/2;
-    margin: 0;
+.side-column {
+    display: grid;
+    gap: 10px;
 }
 
-.booking-form-container,
-.prices-table {
-    grid-column: 1/2;
-    grid-row: 2/4;
-}
-
-.booking-direct,
-.pricing-travel-fees {
-    grid-column: 2/-1;
-}
-
-.booking-travel-fees,
-.prices-vat {
-    grid-column: 2/-1;
-}
 
 /* FORM */
 
@@ -782,7 +679,6 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 
 .booking-form label {
     display: block;
-    margin-bottom: 10px;
     text-transform: uppercase;
     font-size: 13px;
     line-height: 19px;
@@ -802,6 +698,7 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
     border-radius: 8px;
     margin-bottom: 20px;
     padding: 8px;
+    font-size: 16px;
 }
 
 .booking-form .form-check {
@@ -824,19 +721,18 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 
 /* DIRECT */
 
-.booking-direct {
-    position: relative;
+.booking-direct .direct-heading {
+    display: flex;
+    justify-content: space-between;   /* Text on the left, star on the right */
+    align-items: center;              /* Vertically centered in the row */
 }
 
-.booking-direct::after {
+.booking-direct .direct-heading::after {
     content: "";
-    position: absolute;
     width: 14px;
     height: 20px;
     background: url(images/services-star-pic.png) no-repeat center;
-    background-size: contain;           /* Picture inside the given width+height*/
-    top: 20px;
-    right: 20px;
+    background-size: contain;
 }
 
 .direct-list {
@@ -931,18 +827,13 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 
 .partners {
     margin-bottom: 28px;
+    margin-top: 40px;
 }
 
 .partners-title {
     font-size: 30px;
     line-height: 44px;
     letter-spacing: 0.5px;
-}
-
-.partner-list {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
 }
 
 .partners-card-heading {
@@ -960,7 +851,6 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 .business-info {
     border-top: 1px solid var(--card-border);
     padding-top: 28px;
-    padding-bottom: 28px;
 }
 
 .business-info-item {
@@ -986,6 +876,7 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
 .vat-text {
     color: var(--text-dark);
     font-style: normal;
+    margin: 0;
 }
 
 /* FOOTER */
@@ -1050,14 +941,6 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
     margin-bottom: 6px;
 }
 
-.vat-info {
-    margin: 0;
-    padding: 0;
-    margin-bottom: 6px;
-    font-size: 13px;
-    line-height: 20px;
-}
-
 .pricing-vat .vat-text {
     margin: 0;
     padding: 0;
@@ -1099,3 +982,157 @@ logo block as inline-flex (does not stretch to parent width, other text can be p
     background: url(images/arrow-forward.png) no-repeat center;
     transform: rotate(-90deg);
 }
+
+/* MEDIA QUERIES */
+
+@media (min-width: 2200px) {
+    .container {
+        max-width: 1600px;
+    }
+}
+
+@media (min-width: 1600px) {
+    .container { max-width: 1320px; }
+}
+
+@media (max-width: 1024px) {
+    .section-title {
+        font-size: 44px;
+        line-height: 52px;
+    }
+
+    .photo-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .header-wrapper {
+        justify-content: space-between;
+        padding-bottom: 10px;
+    }
+
+    .header-navigation {
+        order: 3;                         /* Menu after the button */
+        width: 100%;                      /* Menu on a separate row */
+    }
+
+    .site-navigation {
+        gap: 20px;
+        min-height: 44px;
+    }
+    
+    .hero-piano {
+        width: 100%;
+        max-width: 420px;
+    }
+
+    .homepage-main-container,
+    .section-heading,
+    .two-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .side-column {
+        gap: 20px;      /* One column: same gap as between other blocks */
+    }
+
+    .cards-list,
+    .business-info-list {
+        flex-direction: column;
+    }
+
+    .slider-arrows {
+        position: static;
+        margin-top: 12px;
+    }
+
+    .slider-text {
+        margin: 0;
+    }
+
+    .about-slider-item {
+        display: none;
+    }
+
+    .about-slider-item.slider-current {
+        display: flex;
+    }
+
+    .gallery {
+        margin-top: 40px;
+    }
+}
+
+
+
+@media (max-width: 480px) {
+    .header-wrapper {
+        row-gap: 0;                       /* No gap between the rows of the header */
+        padding-bottom: 0;
+    }
+
+    .header-logo img {
+        width: 90px;                      /* Logo's size reduced on mobile screens */
+        height: auto;                     /* Proportions stay the same */
+    }
+
+    .site-navigation {
+        flex-direction: column;    /* Row to column */
+        align-items: stretch;      /* Stretches to fit the screen width */
+        gap: 0;
+        min-height: auto;
+    }
+
+    .site-navigation a {
+        padding: 10px 0;
+        text-align: center;
+        border-bottom: 1px solid var(--card-border);
+    }
+
+    .site-navigation li:last-child a {
+        border-bottom: none;              /* Header already has its own border */
+    }
+    
+    .section-title {
+        font-size: 36px;
+        line-height: 44px;
+        letter-spacing: -1px;
+    }
+
+    .nav-hidden {
+        display: none;
+    }
+
+    .hero-photo-wrapper figcaption {
+        font-size: 12px;
+        line-height: 18px;       /* Previously 15px; proportionally to font size */
+    }
+
+    .form-columns,
+    .travel-fees-item {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-grid {
+        gap: 10px;
+    }
+
+    .services-card-heading,
+    .partners-title {
+        font-size: 26px;
+        line-height: 32px;
+    }
+
+    .footer-services {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 8px;
+        text-align: center;
+    }
+
+    .footer-back {
+        justify-self: center;
+    }
+}
+
