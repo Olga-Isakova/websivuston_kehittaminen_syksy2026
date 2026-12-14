@@ -40,13 +40,10 @@ p {
 }
 
 .button::after {
-    content: "";
-    width: 16px;
-    height: 20px;
+    content: "↗";
     margin-left: 8px;
-    background-color: currentColor;   /* стрелка цвета текста */
-    -webkit-mask: url("images/arrow-up-diag.png") no-repeat center;
-    mask: url("images/arrow-up-diag.png") no-repeat center;
+    font-size: 14px;
+    line-height: 1;
 }
 
 .button-light {
